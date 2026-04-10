@@ -1,0 +1,29 @@
+print("=" * 40)
+print("     MARKS TRACKER")
+print("=" * 40)
+
+marks_list = []
+count = 1
+
+while True:
+    user_input = input(f"Student {count} marks (or 'stop' to finish): ")
+    
+    if user_input == 'stop':
+        break
+    
+    marks_list.append(int(user_input))
+    count = count + 1
+
+print("\n" + "=" * 40)
+print("     RESULT")
+print("=" * 40)
+
+if marks_list:
+    print(f"Total students: {len(marks_list)}")
+    print(f"Highest marks: {max(marks_list)}")
+    print(f"Lowest marks: {min(marks_list)}")
+    print(f"Average marks: {sum(marks_list) / len(marks_list):.2f}")
+else:
+    print("No marks entered.")
+
+print("=" * 40)
